@@ -1,0 +1,4 @@
+Runner character and street assets
+- Base body, skin, eyes, clothes, shoes: MakeHuman Community system assets (CC0)
+- Hair (elvs_* styles): by Elvaerwyn, MakeHuman Community asset pack Hair 02 (CC-BY) - credit required
+- Street textures, road, props and obstacles: generated for this project
